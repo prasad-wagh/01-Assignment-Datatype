@@ -1,0 +1,20 @@
+integer=10
+Float=10.5
+Complex=3+5j
+string="prasad"
+List=[1,2,3,4,5]
+Tuple=(1,2,3,4,5)
+Dict={1:"prasad", 2: "dnyanu", 3: "bhushan", 4: "akash"}
+Set={1,2,3,4,5,6}
+Bool=True
+none=None
+print(integer)
+print(Float)
+print(Complex)
+print(string)
+print(List)
+print(Tuple)
+print(Dict)
+print(Set)
+print(Bool)
+print(none)
